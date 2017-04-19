@@ -1,0 +1,2 @@
+Welcome to the BitCryptocoin wiki!
+Bitcoin Crypto Coin mulai populer di tahun 2015-2020 dan harga akan melambung tinggi menpacai 30.000.000 usd per 1 BTc ini adalah awal pengembang mata uang di gital Bitcoin berevolusi sejak di luncurkan di tahun 2013.# ## # # # # ## ### # 
